@@ -8,59 +8,95 @@
 
 <meta charset="UTF-8">
 
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>NITASHOP - GAME 01</title>
+<title>Red Dead Redemption 1 - NITASHOP</title>
 
 <style>
 
+*{box-sizing:border-box}
+
 body{
 
- background:#090909;
+ margin:0;
+
+ background:#080808;
 
  color:white;
 
- font-family:Arial;
+ font-family:Arial,sans-serif;
+
+}
+
+header{
+
+ background:#180000;
+
+ padding:22px;
 
  text-align:center;
 
- padding:25px;
+ border-bottom:2px solid #e00000;
 
 }
 
-h1{color:#ed1c24}
+header h1{color:#ff2929;margin:0}
 
-.card{
+.container{padding:20px;max-width:650px;margin:auto}
 
- background:#191919;
+.cover{
 
- padding:25px;
+ width:100%;
 
- border:1px solid #ed1c24;
+ border-radius:12px;
 
- border-radius:15px;
-
- margin-top:40px;
+ border:1px solid #444;
 
 }
 
-a{
+h2{color:#ff3333}
+
+.info{
+
+ background:#171717;
+
+ border:1px solid #333;
+
+ padding:16px;
+
+ border-radius:12px;
+
+ margin-top:18px;
+
+ line-height:1.8;
+
+}
+
+.button{
 
  display:block;
 
- background:#d71920;
-
- color:white;
+ text-align:center;
 
  text-decoration:none;
 
- padding:14px;
+ padding:15px;
 
- border-radius:8px;
+ border-radius:9px;
 
- margin-top:20px;
+ margin-top:15px;
+
+ font-weight:bold;
 
 }
+
+.download{background:#d90000;color:white}
+
+.line{background:#06c755;color:white}
+
+.back{background:#333;color:white}
+
+footer{text-align:center;color:#888;padding:25px}
 
 </style>
 
@@ -68,25 +104,71 @@ a{
 
 <body>
 
+<header>
+
 <h1>NITASHOP</h1>
 
-<div class="card">
+<p>GAME DOWNLOAD</p>
 
-<h2>GAME 01</h2>
+</header>
 
-<p>รายละเอียดเกม</p>
+<div class="container">
 
-<p>ไฟล์เกม: IPA</p>
+<h2>Red Dead Redemption 1</h2>
 
-<p>ไฟล์เสริม: ZIP (ถ้ามี)</p>
+<p>เวอร์ชัน Thai Sub</p>
 
-<p>กำลังเตรียมไฟล์ดาวน์โหลด</p>
+<div class="info">
+
+<b>รายละเอียดเกม</b><br>
+
+ชื่อเกม: Red Dead Redemption 1<br>
+
+ภาษา: Thai Sub<br>
+
+ขนาดไฟล์: 3.01 GB
 
 </div>
 
-<a href="index.html">กลับหน้าหลัก</a>
+<div class="info">
 
-<a href="https://line.me/ti/p/AdMsrjDwTx">ติดต่อร้าน LINE</a>
+<b>รายละเอียดการติดตั้ง</b><br>
+
+ต้องมี GBox, KSign, ESign หรือแอปอื่น ๆ ที่รองรับ เพื่อใช้ในการติดตั้งเกม
+
+<br><br>
+
+หากไม่มีแอปดังกล่าว กรุณาติดตั้งแอปที่รองรับก่อน
+
+<br><br>
+
+หากติดตั้งไม่เป็น สามารถติดต่อแอดมินผ่าน LINE ได้
+
+<br><br>
+
+ค่าบริการสอนติดตั้งเริ่มต้นเกมละ 50 บาทขึ้นไป ราคาขึ้นอยู่กับเกมที่ต้องการติดตั้ง
+
+</div>
+
+<!-- เพิ่มลิงก์ดาวน์โหลดเมื่อยืนยันสิทธิ์เผยแพร่ไฟล์แล้ว -->
+
+<a class="button line"
+
+href="https://line.me/ti/p/AdMsrjDwTx">
+
+ติดต่อ LINE ร้าน
+
+</a>
+
+<a class="button back" href="index.html">
+
+กลับหน้าแรก
+
+</a>
+
+</div>
+
+<footer>NITASHOP © 2026</footer>
 
 </body>
 
