@@ -1,17 +1,253 @@
-<!doctype html>
+
+
+<!DOCTYPE html>
+
 <html lang="th">
+
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nita | IPA Library</title><link rel="stylesheet" href="style.css">
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>NITASHOP | Game Download</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{
+
+ margin:0;
+
+ background:#090909;
+
+ color:white;
+
+ font-family:Arial,sans-serif;
+
+}
+
+header{
+
+ padding:20px;
+
+ background:#151515;
+
+ border-bottom:2px solid #e50914;
+
+ display:flex;
+
+ justify-content:space-between;
+
+ align-items:center;
+
+}
+
+.logo{font-size:25px;font-weight:bold}
+
+.logo span{color:#ed1c24}
+
+.hero{
+
+ text-align:center;
+
+ padding:55px 20px;
+
+ background:linear-gradient(140deg,#240609,#090909 70%);
+
+}
+
+.hero h1{font-size:35px;margin:0 0 12px}
+
+.hero span{color:#ed1c24}
+
+.hero p{color:#aaa}
+
+.container{padding:22px;max-width:850px;margin:auto}
+
+.heading{
+
+ border-left:4px solid #ed1c24;
+
+ padding-left:12px;
+
+ margin-bottom:20px;
+
+}
+
+.games{
+
+ display:grid;
+
+ grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
+
+ gap:15px;
+
+}
+
+.card{
+
+ background:#181818;
+
+ border:1px solid #333;
+
+ border-radius:12px;
+
+ padding:18px;
+
+ text-align:center;
+
+}
+
+.game-icon{
+
+ height:95px;
+
+ background:#290b0d;
+
+ border-radius:9px;
+
+ display:grid;
+
+ place-items:center;
+
+ font-size:35px;
+
+ color:#ed1c24;
+
+}
+
+.card h3{font-size:16px}
+
+.card p{font-size:12px;color:#aaa}
+
+.btn{
+
+ display:block;
+
+ background:#d71920;
+
+ color:white;
+
+ padding:11px;
+
+ text-decoration:none;
+
+ border-radius:7px;
+
+ font-weight:bold;
+
+ margin-top:12px;
+
+}
+
+.line{
+
+ display:block;
+
+ text-align:center;
+
+ background:#171717;
+
+ border:1px solid #ed1c24;
+
+ color:white;
+
+ text-decoration:none;
+
+ padding:15px;
+
+ border-radius:9px;
+
+ margin-top:30px;
+
+}
+
+footer{
+
+ text-align:center;
+
+ color:#666;
+
+ padding:25px;
+
+ font-size:12px;
+
+}
+
+</style>
+
 </head>
+
 <body>
-<header class="top"><a class="brand" href="index.html">NITA<span>.</span></a><span class="tag">IPA LIBRARY</span></header>
-<main class="wrap">
-<section class="hero"><p class="eyebrow">WELCOME TO NITA</p><h1>ค้นหาและดาวน์โหลด<br><span>IPA ที่คุณต้องการ</span></h1>
-<p class="muted">เลือกไฟล์เพื่อดูรายละเอียดและรายการดาวน์โหลด</p></section>
-<section class="section-head"><h2>รายการไฟล์</h2><span class="muted">คลิกเพื่อดูรายละเอียด</span></section>
-<section id="apps" class="apps"></section>
-<p class="notice">เผยแพร่เฉพาะไฟล์ที่คุณมีสิทธิ์แจกจ่าย และตรวจสอบไฟล์ก่อนดาวน์โหลด</p>
-</main><footer>© <span id="year"></span> Nita</footer>
-<script src="config.js"></script><script src="app.js"></script>
-</body></html>
+
+<header>
+
+ <div class="logo">NITA<span>SHOP</span></div>
+
+ <div>GAME STORE</div>
+
+</header>
+
+<section class="hero">
+
+ <h1>GAME <span>DOWNLOAD</span></h1>
+
+ <p>ศูนย์รวมไฟล์เกมสำหรับ iOS</p>
+
+</section>
+
+<main class="container">
+
+ <h2 class="heading">ALL GAMES</h2>
+
+ <div class="games">
+
+  <div class="card">
+
+   <div class="game-icon">🎮</div>
+
+   <h3>GAME 01</h3>
+
+   <p>รายละเอียดเกม</p>
+
+   <a class="btn" href="game1.html">ดูรายละเอียด</a>
+
+  </div>
+
+  <div class="card">
+
+   <div class="game-icon">🎮</div>
+
+   <h3>GAME 02</h3>
+
+   <p>รายละเอียดเกม</p>
+
+   <a class="btn" href="game2.html">ดูรายละเอียด</a>
+
+  </div>
+
+ </div>
+
+ <a class="line"
+
+ href="https://line.me/ti/p/AdMsrjDwTx"
+
+ target="_blank">
+
+ ติดต่อร้านผ่าน LINE
+
+ </a>
+
+</main>
+
+<footer>
+
+ NITASHOP © 2026
+
+</footer>
+
+</body>
+
+</html>
