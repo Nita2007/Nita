@@ -1,411 +1,308 @@
 
-
 <!DOCTYPE html>
-
 <html lang="th">
-
 <head>
-
 <meta charset="UTF-8">
-
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
 <title>NITASHOP | เกมพอร์ต</title>
 
+<!-- Monetag เดิม -->
 <script>
-
 (function(s){
-
 s.dataset.zone='12513634';
-
 s.src='https://al5sm.com/tag.min.js';
-
 })([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')));
-
 </script>
 
- <script>
+<script>
 (function(s){
-  s.dataset.zone='12513633';
-  s.src='https://n6wxm.com/vignette.min.js';
-})([document.documentElement, document.body]
-.filter(Boolean).pop()
-.appendChild(document.createElement('script')));
+s.dataset.zone='12513633';
+s.src='https://n6wxm.com/vignette.min.js';
+})([document.documentElement, document.body].filter(Boolean).pop().appendChild(document.createElement('script')));
 </script>
- 
-<style>
 
+<style>
 *{box-sizing:border-box}
 
 body{
-
- margin:0;
-
- background:#090909;
-
- color:white;
-
- font-family:Arial,sans-serif;
-
+margin:0;
+background:#090909;
+color:white;
+font-family:Arial,sans-serif;
 }
 
 header{
-
- padding:20px;
-
- background:#151515;
-
- border-bottom:2px solid #e50914;
-
- display:flex;
-
- justify-content:space-between;
-
- align-items:center;
-
+padding:20px;
+background:#151515;
+border-bottom:2px solid #e50914;
+display:flex;
+justify-content:space-between;
+align-items:center;
 }
 
 .logo{font-size:25px;font-weight:bold}
-
 .logo span{color:#ed1c24}
 
 .hero{
-
- text-align:center;
-
- padding:55px 20px;
-
- background:linear-gradient(140deg,#240609,#090909 70%);
-
+text-align:center;
+padding:55px 20px;
+background:linear-gradient(140deg,#240609,#090909 70%);
 }
 
 .hero h1{font-size:35px;margin:0 0 12px}
-
 .hero span{color:#ed1c24}
-
 .hero p{color:#aaa}
 
 .container{padding:22px;max-width:850px;margin:auto}
 
 .heading{
-
- border-left:4px solid #ed1c24;
-
- padding-left:12px;
-
- margin-bottom:20px;
-
+border-left:4px solid #ed1c24;
+padding-left:12px;
+margin-bottom:20px;
 }
 
 .games{
-
- display:grid;
-
- grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
-
- gap:15px;
-
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
+gap:15px;
 }
 
 .card{
-
- background:#181818;
-
- border:1px solid #333;
-
- border-radius:12px;
-
- padding:18px;
-
- text-align:center;
-
+background:#181818;
+border:1px solid #333;
+border-radius:12px;
+padding:18px;
+text-align:center;
 }
 
 .game-icon{
-
- height:95px;
-
- background:#290b0d;
-
- border-radius:9px;
-
- display:grid;
-
- place-items:center;
-
- font-size:35px;
-
- color:#ed1c24;
-
+height:95px;
+background:#290b0d;
+border-radius:9px;
+display:grid;
+place-items:center;
+font-size:35px;
+color:#ed1c24;
 }
 
 .card h3{font-size:16px}
-
 .card p{font-size:12px;color:#aaa}
 
 .btn{
+display:block;
+background:#d71920;
+color:white;
+padding:11px;
+text-decoration:none;
+border-radius:7px;
+font-weight:bold;
+margin-top:12px;
+}
 
- display:block;
+/* พื้นที่โฆษณา */
+.ad-wrap{
+display:flex;
+justify-content:center;
+align-items:center;
+width:100%;
+margin:25px auto;
+overflow:hidden;
+}
 
- background:#d71920;
+.ad-wide{
+width:728px;
+max-width:100%;
+min-height:90px;
+}
 
- color:white;
+.ad-square{
+width:300px;
+max-width:100%;
+min-height:250px;
+}
 
- padding:11px;
-
- text-decoration:none;
-
- border-radius:7px;
-
- font-weight:bold;
-
- margin-top:12px;
-
+/* ซ่อน Banner 728x90 บนมือถือ */
+@media(max-width:767px){
+.ad-wide{
+display:none;
+}
 }
 
 .line{
-
- display:block;
-
- text-align:center;
-
- background:#171717;
-
- border:1px solid #ed1c24;
-
- color:white;
-
- text-decoration:none;
-
- padding:15px;
-
- border-radius:9px;
-
- margin-top:30px;
-
+display:block;
+text-align:center;
+background:#171717;
+border:1px solid #ed1c24;
+color:white;
+text-decoration:none;
+padding:15px;
+border-radius:9px;
+margin-top:30px;
 }
 
 footer{
-
- text-align:center;
-
- color:#666;
-
- padding:25px;
-
- font-size:12px;
-
+text-align:center;
+color:#666;
+padding:25px;
+font-size:12px;
 }
-
 </style>
-
 </head>
 
 <body>
 
 <header>
-
- <div class="logo">NITA<span>SHOP</span></div>
-
- <div>GAME PORT NO SELL</div>
-
+<div class="logo">NITA<span>SHOP</span></div>
+<div>GAME PORT NO SELL</div>
 </header>
 
 <section class="hero">
-
- <h1>GAME <span>DOWNLOAD</span></h1>
-
- <p> ศูนย์รวมเกมพอร์ต IOS/AD</p>
-
+<h1>GAME <span>DOWNLOAD</span></h1>
+<p>ศูนย์รวมเกมพอร์ต IOS/AD</p>
 </section>
+
+<!-- Adsterra Banner 728x90 -->
+<div class="ad-wrap ad-wide">
+<div>
+<script>
+atOptions = {
+'key' : '520ae1fe4cfb8fae9249bb96b7d01e52',
+'format' : 'iframe',
+'height' : 90,
+'width' : 728,
+'params' : {}
+};
+</script>
+<script data-cfasync="false" src="https://bellnewyork.org/22/520ae1fe4cfb8fae9249bb96b7d01e52"></script>
+</div>
+</div>
 
 <main class="container">
 
- <h2 class="heading">ALL GAMES</h2>
+<h2 class="heading">ALL GAMES</h2>
 
- <div class="games">
-
-  <div class="card">
-
-   <div class="game-icon" style="width:100%; height:170px; display:flex; justify-content:center; align-items:center; margin-bottom:15px; overflow:hidden;">
-  <img src="rdr1.PNG"
-       alt="Red Dead Redemption 1"
-       style="width:100%; height:100%; object-fit:contain; display:block;">
-</div>
-
-   <h3>เรดเดด รีเดมป์ชัน 1 (ซับไทย) ios By.อยากแปลเล่นเองK</h3>
-
-   <p>รายละเอียดเกม</p>
-
-   <a class="btn" href="game1.html">ดูรายละเอียด</a>
-
-  </div>
-
-  <div class="card">
-
-   <div class="game-icon" style="width:100%; height:170px; display:flex; justify-content:center; align-items:center; margin-bottom:15px; overflow:hidden;">
-  <img src="gtav.JPG"
-       alt="GTA V MOD THAI"
-       style="width:100%; height:100%; object-fit:contain; display:block;">
-</div>
-
-   <h3>จีทีเอ วี (ซับไทย) ios</h3>
-
-   <p>รายละเอียดเกม</p>
-
-   <a class="btn" href="game2.html">ดูรายละเอียด</a>
-
-  </div>
+<div class="games">
 
 <div class="card">
-
-   <div class="game-icon" style="width:100%; height:170px; display:flex; justify-content:center; align-items:center; margin-bottom:15px; overflow:hidden;">
-  <img src="l4d2.PNG"
-       alt="Left 4 Dead 2"
-       style="width:100%; height:100%; object-fit:contain; display:block;">
+<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
+<img src="rdr1.PNG" alt="Red Dead Redemption 1" style="width:100%;height:100%;object-fit:contain;display:block;">
 </div>
-
-   <h3>Left 4 Dead 2 ios</h3>
-
-   <p>รายละเอียดเกม</p>
-
-   <a class="btn" href="game3.html">ดูรายละเอียด</a>
-
-  </div>
+<h3>เรดเดด รีเดมป์ชัน 1 (ซับไทย) ios By.อยากแปลเล่นเองK</h3>
+<p>รายละเอียดเกม</p>
+<a class="btn" href="game1.html">ดูรายละเอียด</a>
+</div>
 
 <div class="card">
-
-   <div class="game-icon" style="width:100%; height:170px; display:flex; justify-content:center; align-items:center; margin-bottom:15px; overflow:hidden;">
-  <img src="l4d2.PNG"
-       alt="Left 4 Dead 2"
-       style="width:100%; height:100%; object-fit:contain; display:block;">
+<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
+<img src="gtav.JPG" alt="GTA V MOD THAI" style="width:100%;height:100%;object-fit:contain;display:block;">
 </div>
-  
+<h3>จีทีเอ วี (ซับไทย) ios</h3>
+<p>รายละเอียดเกม</p>
+<a class="btn" href="game2.html">ดูรายละเอียด</a>
+</div>
+
+<div class="card">
+<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
+<img src="l4d2.PNG" alt="Left 4 Dead 2" style="width:100%;height:100%;object-fit:contain;display:block;">
+</div>
+<h3>Left 4 Dead 2 ios</h3>
+<p>รายละเอียดเกม</p>
+<a class="btn" href="game3.html">ดูรายละเอียด</a>
+</div>
+
+<div class="card">
+<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
+<img src="l4d2.PNG" alt="Left 4 Dead 2" style="width:100%;height:100%;object-fit:contain;display:block;">
+</div>
 <h3>Left 4 Dead 2 Android</h3>
-
-   <p>รายละเอียดเกม</p>
-
-   <a class="btn" href="game4.html">ดูรายละเอียด</a>
-
-  </div>
+<p>รายละเอียดเกม</p>
+<a class="btn" href="game4.html">ดูรายละเอียด</a>
+</div>
 
 <div class="card">
-
-   <div class="game-icon" style="width:100%; height:170px; display:flex; justify-content:center; align-items:center; margin-bottom:15px; overflow:hidden;">
-  <img src="gtaiv.PNG"
-       alt="Gta IV"
-       style="width:100%; height:100%; object-fit:contain; display:block;">
+<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
+<img src="gtaiv.PNG" alt="Gta IV" style="width:100%;height:100%;object-fit:contain;display:block;">
 </div>
-  
 <h3>Gta IV ios</h3>
-
-   <p>รายละเอียดเกม</p>
-
-   <a class="btn" href="game5.html">ดูรายละเอียด</a>
-
-  </div>
-
-  <div class="card">
-
-   <div class="game-icon" style="width:100%; height:170px; display:flex; justify-content:center; align-items:center; margin-bottom:15px; overflow:hidden;">
-  <img src="nrts3.PNG"
-       alt="Naruto Shippūden: Ultimate Ninja Storm 3"
-       style="width:100%; height:100%; object-fit:contain; display:block;">
+<p>รายละเอียดเกม</p>
+<a class="btn" href="game5.html">ดูรายละเอียด</a>
 </div>
-  
+
+<div class="card">
+<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
+<img src="nrts3.PNG" alt="Naruto Storm 3" style="width:100%;height:100%;object-fit:contain;display:block;">
+</div>
 <h3>Naruto Shippūden: Ultimate Ninja Storm 3 ios</h3>
-
-   <p>รายละเอียดเกม</p>
-
-   <a class="btn" href="game6.html">ดูรายละเอียด</a>
-
-  </div>
+<p>รายละเอียดเกม</p>
+<a class="btn" href="game6.html">ดูรายละเอียด</a>
+</div>
 
 <div class="card">
-
-   <div class="game-icon" style="width:100%; height:170px; display:flex; justify-content:center; align-items:center; margin-bottom:15px; overflow:hidden;">
-  <img src="nrts4.JPG"
-       alt="NARUTO STORM 4 IOS"
-       style="width:100%; height:100%; object-fit:contain; display:block;">
+<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
+<img src="nrts4.JPG" alt="NARUTO STORM 4 IOS" style="width:100%;height:100%;object-fit:contain;display:block;">
 </div>
-  
 <h3>NARUTO STORM 4 IOS</h3>
-
-   <p>รายละเอียดเกม</p>
-
-   <a class="btn" href="game7.html">ดูรายละเอียด</a>
-
-  </div>
+<p>รายละเอียดเกม</p>
+<a class="btn" href="game7.html">ดูรายละเอียด</a>
+</div>
 
 <div class="card">
-
-   <div class="game-icon" style="width:100%; height:170px; display:flex; justify-content:center; align-items:center; margin-bottom:15px; overflow:hidden;">
-  <img src="jason.JPG"
-       alt="เจสัน ศุกร์ 13 IOS/ANDROID"
-       style="width:100%; height:100%; object-fit:contain; display:block;">
+<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
+<img src="jason.JPG" alt="Jason Friday 13" style="width:100%;height:100%;object-fit:contain;display:block;">
 </div>
-  
 <h3>เจสัน ศุกร์ 13 IOS/ANDROID</h3>
-
-   <p>รายละเอียดเกม</p>
-
-   <a class="btn" href="game8.html">ดูรายละเอียด</a>
-
-  </div>
+<p>รายละเอียดเกม</p>
+<a class="btn" href="game8.html">ดูรายละเอียด</a>
+</div>
 
 <div class="card">
-
-   <div class="game-icon" style="width:100%; height:170px; display:flex; justify-content:center; align-items:center; margin-bottom:15px; overflow:hidden;">
-  <img src="thesims3.PNG"
-       alt="THE SIMS 3"
-       style="width:100%; height:100%; object-fit:contain; display:block;">
+<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
+<img src="thesims3.PNG" alt="THE SIMS 3" style="width:100%;height:100%;object-fit:contain;display:block;">
 </div>
-  
 <h3>The Sims 3 IOS</h3>
-
-   <p>รายละเอียดเกม</p>
-
-   <a class="btn" href="game9.html">ดูรายละเอียด</a>
-
-  </div>
-
-<div class="card">
-
-   <div class="game-icon" style="width:100%; height:170px; display:flex; justify-content:center; align-items:center; margin-bottom:15px; overflow:hidden;">
-  <img src="rdr1.PNG"
-       alt="Red Dead Redemption 1 Android"
-       style="width:100%; height:100%; object-fit:contain; display:block;">
+<p>รายละเอียดเกม</p>
+<a class="btn" href="game9.html">ดูรายละเอียด</a>
 </div>
 
-   <h3>เรดเดด รีเดมป์ชัน 1 (ซับไทย) Android By.อยากแปลเล่นเองK</h3>
+<div class="card">
+<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
+<img src="rdr1.PNG" alt="Red Dead Redemption 1 Android" style="width:100%;height:100%;object-fit:contain;display:block;">
+</div>
+<h3>เรดเดด รีเดมป์ชัน 1 (ซับไทย) Android By.อยากแปลเล่นเองK</h3>
+<p>รายละเอียดเกม</p>
+<a class="btn" href="game10.html">ดูรายละเอียด</a>
+</div>
 
-   <p>รายละเอียดเกม</p>
+</div>
 
-   <a class="btn" href="game10.html">ดูรายละเอียด</a>
+<!-- Adsterra Banner 300x250 -->
+<div class="ad-wrap">
+<div class="ad-square">
+<script>
+atOptions = {
+'key' : '311859d460ccadb9d3304a96d986f4e4',
+'format' : 'iframe',
+'height' : 250,
+'width' : 300,
+'params' : {}
+};
+</script>
+<script data-cfasync="false" src="https://bellnewyork.org/22/311859d460ccadb9d3304a96d986f4e4"></script>
+</div>
+</div>
 
-  </div>
-  
- </div>
-
- <a class="line"
-
- href="https://line.me/ti/p/AdMsrjDwTx"
-
- target="_blank">
-
- ติดต่อร้านผ่าน LINE
-
- </a>
+<a class="line"
+href="https://line.me/ti/p/AdMsrjDwTx"
+target="_blank">
+ติดต่อร้านผ่าน LINE
+</a>
 
 </main>
 
 <footer>
-
- NITASHOP © 2026
- สนับสนุนได้ที่ไลน์ร้าน
-
+NITASHOP © 2026
+สนับสนุนได้ที่ไลน์ร้าน
 </footer>
- 
-</body>
 
+</body>
 </html>
