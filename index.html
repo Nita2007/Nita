@@ -121,9 +121,32 @@ max-width:100%;
 min-height:250px;
 }
 
-/* ซ่อน Banner 728x90 บนมือถือ */
+.ad-160-300{
+width:160px;
+min-height:300px;
+}
+
+.ad-160-600{
+width:160px;
+min-height:600px;
+}
+
+.ad-320-50{
+width:320px;
+max-width:100%;
+min-height:50px;
+}
+
+.ad-468-60{
+width:468px;
+max-width:100%;
+min-height:60px;
+}
+
+/* ซ่อนโฆษณาขนาดใหญ่บนมือถือ */
 @media(max-width:767px){
-.ad-wide{
+.ad-wide,
+.ad-160-600{
 display:none;
 }
 }
@@ -161,7 +184,7 @@ font-size:12px;
 <p>ศูนย์รวมเกมพอร์ต IOS/AD</p>
 </section>
 
-<!-- Adsterra Banner 728x90 -->
+<!-- Banner 728x90 เดิม -->
 <div class="ad-wrap ad-wide">
 <div>
 <script>
@@ -177,9 +200,41 @@ atOptions = {
 </div>
 </div>
 
+<!-- Banner 320x50 -->
+<div class="ad-wrap ad-320-50">
+<div>
+<script>
+atOptions = {
+'key' : '0a99c27b09201d17a16c5cb8165eba34',
+'format' : 'iframe',
+'height' : 50,
+'width' : 320,
+'params' : {}
+};
+</script>
+<script data-cfasync="false" src="https://bellnewyork.org/22/0a99c27b09201d17a16c5cb8165eba34"></script>
+</div>
+</div>
+
 <main class="container">
 
 <h2 class="heading">ALL GAMES</h2>
+
+<!-- Banner 468x60 -->
+<div class="ad-wrap ad-468-60">
+<div>
+<script>
+atOptions = {
+'key' : '453236c848c0a502a836138933ab3d83',
+'format' : 'iframe',
+'height' : 60,
+'width' : 468,
+'params' : {}
+};
+</script>
+<script data-cfasync="false" src="https://bellnewyork.org/22/453236c848c0a502a836138933ab3d83"></script>
+</div>
+</div>
 
 <div class="games">
 
@@ -275,7 +330,46 @@ atOptions = {
 
 </div>
 
-<!-- Adsterra Banner 300x250 -->
+<!-- Banner 160x300 -->
+<div class="ad-wrap ad-160-300">
+<div>
+<script>
+atOptions = {
+'key' : '5239e0715fbb43414bfe5d261ef974fd',
+'format' : 'iframe',
+'height' : 300,
+'width' : 160,
+'params' : {}
+};
+</script>
+<script data-cfasync="false" src="https://bellnewyork.org/22/5239e0715fbb43414bfe5d261ef974fd"></script>
+</div>
+</div>
+
+<!-- Banner 160x600 -->
+<div class="ad-wrap ad-160-600">
+<div>
+<script>
+atOptions = {
+'key' : '0e6e2a4bbb5419b76a0f4f0bd74dc5d1',
+'format' : 'iframe',
+'height' : 600,
+'width' : 160,
+'params' : {}
+};
+</script>
+<script data-cfasync="false" src="https://bellnewyork.org/22/0e6e2a4bbb5419b76a0f4f0bd74dc5d1"></script>
+</div>
+</div>
+
+<!-- Container Ad -->
+<div class="ad-wrap">
+<div id="container-274c2580d11151d7128e91a6ea5fdfe4"></div>
+</div>
+
+<script async fetchpriority="high" data-cfasync="false" src="https://bellnewyork.org/21/274c2580d11151d7128e91a6ea5fdfe4"></script>
+
+<!-- Banner 300x250 เดิม -->
 <div class="ad-wrap">
 <div class="ad-square">
 <script>
@@ -293,7 +387,7 @@ atOptions = {
 
 <a class="line"
 href="https://line.me/ti/p/AdMsrjDwTx"
-target="_blank">
+target="_blank" rel="noopener noreferrer">
 ติดต่อร้านผ่าน LINE
 </a>
 
