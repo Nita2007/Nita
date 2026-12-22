@@ -238,7 +238,6 @@ z-index:1;
 <h1>GAME <span>DOWNLOAD</span></h1>
 <p>ศูนย์รวมเกมพอร์ต IOS / ANDROID</p>
 
-<!-- ปุ่ม LINE ที่เหลือไว้ -->
 <a class="line-contact"
 href="https://line.me/ti/p/AdMsrjDwTx"
 target="_blank"
@@ -422,21 +421,28 @@ NITASHOP © 2026<br>
 <script>
 function filterGames(platform,button){
 
-document.querySelectorAll('.card').forEach(card=>{
-const platforms=card.dataset.platform.split(' ');
-card.style.display=platforms.includes(platform)?'block':'none';
-});
+  document.querySelectorAll('.card').forEach(card=>{
+    const platforms = card.dataset.platform
+      .toLowerCase()
+      .split(' ');
 
-document.querySelectorAll('.category button').forEach(btn=>{
-btn.classList.remove('active');
-});
+    card.style.display = platforms.includes(platform)
+      ? 'block'
+      : 'none';
+  });
 
-button.classList.add('active');
+  document.querySelectorAll('.category button').forEach(btn=>{
+    btn.classList.remove('active');
+  });
 
-document.getElementById('categoryTitle').textContent=
-platform==='ios'?'IOS GAMES':'ANDROID GAMES';
+  button.classList.add('active');
 
+  document.getElementById('categoryTitle').textContent =
+    platform === 'ios' ? 'IOS GAMES' : 'ANDROID GAMES';
 }
+
+/* เปิดเว็บไซต์ครั้งแรก แสดงเฉพาะเกม IOS */
+filterGames('ios', document.querySelector('.category button'));
 </script>
 
 </body>
