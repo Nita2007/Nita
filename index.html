@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="th">
 <head>
@@ -21,9 +22,8 @@ s.src='https://n6wxm.com/vignette.min.js';
 </script>
 
 <script src="https://5gvci.com/act/files/tag.min.js?z=12526215" data-cfasync="false" async></script>
-
 <script src="https://quge5.com/88/tag.min.js" data-zone="325596" async data-cfasync="false"></script>
-  
+
 <style>
 *{box-sizing:border-box}
 
@@ -68,6 +68,29 @@ padding-left:12px;
 margin-bottom:20px;
 }
 
+.category{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:12px;
+margin-bottom:25px;
+}
+
+.category button{
+background:#181818;
+border:1px solid #444;
+border-radius:10px;
+color:white;
+padding:17px 10px;
+font-size:16px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.category button.active{
+background:#d71920;
+border-color:#ed1c24;
+}
+
 .games{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
@@ -83,13 +106,22 @@ text-align:center;
 }
 
 .game-icon{
-height:95px;
+width:100%;
+height:170px;
+display:flex;
+justify-content:center;
+align-items:center;
+margin-bottom:15px;
+overflow:hidden;
 background:#290b0d;
 border-radius:9px;
-display:grid;
-place-items:center;
-font-size:35px;
-color:#ed1c24;
+}
+
+.game-icon img{
+width:100%;
+height:100%;
+object-fit:contain;
+display:block;
 }
 
 .card h3{font-size:16px}
@@ -124,6 +156,13 @@ color:#666;
 padding:25px;
 font-size:12px;
 }
+
+@media(max-width:400px){
+.container{padding:15px}
+.games{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.card{padding:10px}
+.card h3{font-size:13px}
+}
 </style>
 </head>
 
@@ -136,195 +175,171 @@ font-size:12px;
 
 <section class="hero">
 <h1>GAME <span>DOWNLOAD</span></h1>
-<p>ศูนย์รวมเกมพอร์ต IOS/AD</p>
+<p>ศูนย์รวมเกมพอร์ต IOS / ANDROID</p>
 </section>
 
 <main class="container">
 
-<h2 class="heading">ALL GAMES</h2>
+<h2 class="heading">SELECT PLATFORM</h2>
+
+<div class="category">
+<button class="active" onclick="filterGames('ios',this)">
+🍎 IOS GAMES
+</button>
+
+<button onclick="filterGames('android',this)">
+🤖 ANDROID GAMES
+</button>
+</div>
+
+<h2 class="heading" id="categoryTitle">IOS GAMES</h2>
 
 <div class="games">
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="rdr1.PNG" alt="Red Dead Redemption 1" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<!-- IOS -->
+
+<div class="card" data-platform="ios">
+<div class="game-icon"><img src="rdr1.PNG" alt="Red Dead Redemption 1"></div>
 <h3>เรดเดด รีเดมป์ชัน 1 (ซับไทย) ios By.อยากแปลเล่นเองK</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game1.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="gtav.JPG" alt="GTA V MOD THAI" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="ios">
+<div class="game-icon"><img src="gtav.JPG" alt="GTA V MOD THAI"></div>
 <h3>จีทีเอ วี (ซับไทย) ios</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game2.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="l4d2.PNG" alt="Left 4 Dead 2" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="ios">
+<div class="game-icon"><img src="l4d2.PNG" alt="Left 4 Dead 2"></div>
 <h3>Left 4 Dead 2 ios</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game3.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="l4d2.PNG" alt="Left 4 Dead 2 Android" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
-<h3>Left 4 Dead 2 Android</h3>
-<p>รายละเอียดเกม</p>
-<a class="btn" href="game4.html">ดูรายละเอียด</a>
-</div>
-
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="gtaiv.PNG" alt="Gta IV" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="ios">
+<div class="game-icon"><img src="gtaiv.PNG" alt="GTA IV"></div>
 <h3>Gta IV ios</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game5.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="nrts3.PNG" alt="Naruto Storm 3" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="ios">
+<div class="game-icon"><img src="nrts3.PNG" alt="Naruto Storm 3"></div>
 <h3>Naruto Shippūden: Ultimate Ninja Storm 3 ios</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game6.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="nrts4.JPG" alt="NARUTO STORM 4 IOS" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="ios">
+<div class="game-icon"><img src="nrts4.JPG" alt="Naruto Storm 4"></div>
 <h3>NARUTO STORM 4 IOS</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game7.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="jason.JPG" alt="Jason Friday 13" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="ios android">
+<div class="game-icon"><img src="jason.JPG" alt="Jason Friday 13"></div>
 <h3>เจสัน ศุกร์ 13 IOS/ANDROID</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game8.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="thesims3.PNG" alt="THE SIMS 3" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="ios">
+<div class="game-icon"><img src="thesims3.PNG" alt="The Sims 3"></div>
 <h3>The Sims 3 IOS</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game9.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="rdr1.PNG" alt="Red Dead Redemption 1 Android" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
-<h3>เรดเดด รีเดมป์ชัน 1 (ซับไทย) Android By.อยากแปลเล่นเองK</h3>
-<p>รายละเอียดเกม</p>
-<a class="btn" href="game10.html">ดูรายละเอียด</a>
-</div>
-
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="op4.PNG" alt="One Piece Pirate Warriors 4 IOS" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="ios">
+<div class="game-icon"><img src="op4.PNG" alt="One Piece Pirate Warriors 4"></div>
 <h3>One Piece Pirate Warriors 4 IOS</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game11.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="fc27.PNG" alt="FC 27 IOS" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="ios">
+<div class="game-icon"><img src="fc27.PNG" alt="FC 27"></div>
 <h3>FC 27 IOS</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game12.html">ดูรายละเอียด</a>
-</div>  
-
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="fifa22.jpg" alt="FIFA 22 IOS" style="width:100%;height:100%;object-fit:contain;display:block;">
 </div>
+
+<div class="card" data-platform="ios">
+<div class="game-icon"><img src="fifa22.jpg" alt="FIFA 22"></div>
 <h3>FIFA 22 IOS</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game13.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="far4.PNG" alt="Far Cry 4 IOS" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="ios">
+<div class="game-icon"><img src="far4.PNG" alt="Far Cry 4"></div>
 <h3>Far Cry 4 IOS</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game14.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="proto2.PNG" alt="Prototype 2 IOS" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="ios">
+<div class="game-icon"><img src="proto2.PNG" alt="Prototype 2"></div>
 <h3>Prototype 2 IOS</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="game15.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="nfsmwt.JPG" alt="Need For Speed Most Wanted Android" style="width:100%;height:100%;object-fit:contain;display:block;">
+<!-- ANDROID -->
+
+<div class="card" data-platform="android">
+<div class="game-icon"><img src="l4d2.PNG" alt="Left 4 Dead 2 Android"></div>
+<h3>Left 4 Dead 2 Android</h3>
+<p>รายละเอียดเกม</p>
+<a class="btn" href="game4.html">ดูรายละเอียด</a>
 </div>
+
+<div class="card" data-platform="android">
+<div class="game-icon"><img src="rdr1.PNG" alt="Red Dead Redemption 1 Android"></div>
+<h3>เรดเดด รีเดมป์ชัน 1 (ซับไทย) Android By.อยากแปลเล่นเองK</h3>
+<p>รายละเอียดเกม</p>
+<a class="btn" href="game10.html">ดูรายละเอียด</a>
+</div>
+
+<div class="card" data-platform="android">
+<div class="game-icon"><img src="nfsmwt.JPG" alt="Need For Speed Most Wanted"></div>
 <h3>Need For Speed Most Wanted Android</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="gamenfs.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="acbf.PNG" alt="Assassin's Creed IV Black Flag Android" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="android">
+<div class="game-icon"><img src="acbf.PNG" alt="Assassin's Creed IV Black Flag"></div>
 <h3>Assassin's Creed IV Black Flag Android</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="gameacbf.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="re6.PNG" alt="Resident Evil 6 Android" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="android">
+<div class="game-icon"><img src="re6.PNG" alt="Resident Evil 6"></div>
 <h3>Resident Evil 6 Android</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="gamere6.html">ดูรายละเอียด</a>
 </div>
 
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="mafia2.PNG" alt="Mafia II Android" style="width:100%;height:100%;object-fit:contain;display:block;">
-</div>
+<div class="card" data-platform="android">
+<div class="game-icon"><img src="mafia2.PNG" alt="Mafia II"></div>
 <h3>Mafia II Android</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="gamemafia2.html">ดูรายละเอียด</a>
-</div> 
-
-<div class="card">
-<div class="game-icon" style="width:100%;height:170px;display:flex;justify-content:center;align-items:center;margin-bottom:15px;overflow:hidden;">
-<img src="gtav.JPG" alt="GTA V Android" style="width:100%;height:100%;object-fit:contain;display:block;">
 </div>
+
+<div class="card" data-platform="android">
+<div class="game-icon"><img src="gtav.JPG" alt="GTA V Android"></div>
 <h3>จีทีเอ วี Android</h3>
 <p>รายละเอียดเกม</p>
 <a class="btn" href="gamegtavad.html">ดูรายละเอียด</a>
 </div>
-  
+
 </div>
 
 <a class="line"
@@ -337,9 +352,29 @@ rel="noopener noreferrer">
 </main>
 
 <footer>
-NITASHOP © 2026
+NITASHOP © 2026<br>
 สนับสนุนได้ที่ไลน์ร้าน
 </footer>
+
+<script>
+function filterGames(platform,button){
+
+document.querySelectorAll('.card').forEach(card=>{
+const platforms=card.dataset.platform.split(' ');
+card.style.display=platforms.includes(platform)?'block':'none';
+});
+
+document.querySelectorAll('.category button').forEach(btn=>{
+btn.classList.remove('active');
+});
+
+button.classList.add('active');
+
+document.getElementById('categoryTitle').textContent=
+platform==='ios'?'IOS GAMES':'ANDROID GAMES';
+
+}
+</script>
 
 </body>
 </html>
