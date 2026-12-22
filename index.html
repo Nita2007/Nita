@@ -32,6 +32,27 @@ margin:0;
 background:#090909;
 color:white;
 font-family:Arial,sans-serif;
+position:relative;
+}
+
+/* LOGO WATERMARK */
+body::before{
+content:"";
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+width:85vw;
+height:85vw;
+max-width:600px;
+max-height:600px;
+background-image:url("logo.PNG");
+background-repeat:no-repeat;
+background-position:center;
+background-size:contain;
+opacity:0.10;
+pointer-events:none;
+z-index:0;
 }
 
 header{
@@ -41,6 +62,8 @@ border-bottom:2px solid #e50914;
 display:flex;
 justify-content:space-between;
 align-items:center;
+position:relative;
+z-index:1;
 }
 
 .logo{font-size:25px;font-weight:bold}
@@ -59,7 +82,9 @@ font-weight:bold;
 .hero{
 text-align:center;
 padding:45px 20px;
-background:linear-gradient(140deg,#240609,#090909 70%);
+background:linear-gradient(140deg,rgba(36,6,9,.92),rgba(9,9,9,.85) 70%);
+position:relative;
+z-index:1;
 }
 
 .store-logo{
@@ -91,6 +116,8 @@ object-fit:contain;
 padding:22px;
 max-width:850px;
 margin:auto;
+position:relative;
+z-index:1;
 }
 
 .heading{
@@ -129,7 +156,7 @@ gap:15px;
 }
 
 .card{
-background:#181818;
+background:rgba(24,24,24,.92);
 border:1px solid #333;
 border-radius:12px;
 padding:18px;
@@ -174,6 +201,8 @@ text-align:center;
 color:#666;
 padding:25px;
 font-size:12px;
+position:relative;
+z-index:1;
 }
 
 @media(max-width:400px){
@@ -398,7 +427,6 @@ document.getElementById('categoryTitle').textContent=
 platform==='ios'?'IOS GAMES':'ANDROID GAMES';
 
 }
-
 </script>
 
 </body>
